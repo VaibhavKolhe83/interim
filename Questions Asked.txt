@@ -1,0 +1,147 @@
+Questions Asked
+"1. Intro
+2.Mini project code
+3.which one is good xpath or css selector and why?
+4. in what situations you will use css selector even xpath is good?
+5.why did you import util list package
+6.what all other present in util
+7.what is collection and what are present in collection frame work
+8.asked to open google.com and locate the mic icon using xpath
+9.why string is immutable and why(code also)
+10. why list is mutable and why
+11.how do you switch between windows
+12.difference between close and quit? and asked to explain in real situations
+13.if multiple tabs are opened if you close currently focused tab using close(), at this situation which tab will get focused"
+
+
+"1. Tell Me about Yourself.
+2. Tell me about your case study, what have done?
+3. Write a java program to check whether the given string is a palindrome or not and explain every line of code.
+4. How to capture 'x' No.of failed test cases among 'n' No.of test cases?
+5. what are the different kind of waits in selenium?
+6. What is the difference between Implicit and Explicit wait?
+7. What is an alert and how to handle alerts?
+8. What is an window handle ID?
+    i. How to get multiple window handles?
+    ii. How to save multiple window handles?
+    iii. How to switch to a particular window?
+9. How to get the window handle?
+10. Using xpath:
+     i. Find an input tag with id=""userinput"" and give the user name.
+     ii. Find a button tag <button>Forgot</button> with partial link text.
+     iii. Find a Login using text()."
+
+
+"1. Introduction
+2. Mini Project explaination 
+3. Util packages
+4. Strings (mutable or immutable)
+5. Locators
+6. writing the xpath for web elements(Google.com - asked to locate the microphone element[svg element])
+7. implicit, explicit and fluent wait 
+8. Write the syntax for fluent wait
+9.  Sorting techniques(bubble sort & selection sort or any other)
+10. When you are going stop the automation for the designed test cases
+11. Try and catch block
+12. Difference between final and finalize() "
+"Inheritance
+Final Vs Static 
+Exception , Null Pointer Exception 
+Exception you faced in Selenium
+Write java code to find duplicate character in string
+write a xpath 
+"
+
+
+"Java - OOPS with general examples (in deep about 15Min)
+SQL- Joins
+Selenium - WebDriver , TestNg - Assertions
+general scenarios based Questions To Open a website 
+If You got an issue in project how can uh solve it."
+"Intro
+Project code line by line explanation (In-depth)
+Waits in Selenium (Implicit, Explicit, Fluent)
+XPath (contains, starts-with, normalize-space, basic XPath
+ JavaScript Executor
+ String reverse code in Java"
+
+
+"1) Self Intro
+2) Demonstrate Project
+3) code to reverse a string.
+4) What are the Waits used in your project and explain types?
+5) Which is efficent in Webpage in dynamic & it is taking long time to load for this we use Implict wait or Explict Wait?
+6) We are running couple of test cases here we have 40-60 test cases, due to some reasons 15-20 test cases are failed. Can we re-try the failed test cases?
+7) Capture the screenshot of failed test case. In that case what you use?
+8) getWindowHandle() and getWindowHandles().
+9) When you are using getWindowHandles there is multiple tabs (Multiple string ids) How do you store them?
+10) Their is a drop down you have to select the all the elements. Which method you will use?
+11) What are the uses of TestNG?
+12) How do you handle Alert? What are the Alert handling Methods?"
+
+
+
+
+
+"How to Handle DatePicker 
+What Exception faced in project
+Handling Switching between windows
+Write a locator for given elements
+Java Reverse String Program
+What is TestNG
+TestNG Annotations
+@Test annotation with priority 
+TestNG Assertion
+What dependsOnMethod parameter in TestNG
+How to disable test case execution in TestNG
+Listeners in TestNG
+What is ThreadCount and InvocationCount in TestNG
+Explain how to hover mouse element  
+
+
+
+
+"
+"1.Intro
+2.Project explanation 
+3.Xpath:
+  (a) Find xpath for <input type =""Password"" name=""User"">
+  (b) Find Xpath for <div class=""error_msg"">Invalid Password</dov>
+  (c)Write xpath using partial linkText for <a href=""/forgot"">forgot   password</a>
+4.Write a Java program to check the string is palindrome
+5. Waits and its differences in selenium
+6.How to handle alerts and what are the methods we have
+7.How to switch between two windows
+8.How to switch between frames
+9.Advantages of TestNG
+10.How to capture failed Testcases Screenshot
+11.How to select dropdown and how to select all options at a time 
+12.How to draganddrop an element"
+
+
+
+
+
+
+"Scenario based question on selenium
+Alternative method to sendKeys() method
+Diff between Soft Assert and Verify
+Open source frameworks supported by TestNG
+What is locator and which is good and when to use which?
+Diff between relative and absoulate xpath
+Explain in detail : webDriver d = new ChromeDriver();
+How WebDriver works?
+Exceptions you seen in selenium and explain each?
+Scenario: What will happen when no browser is open and I use .navigate().to() and what if I use .get()
+How to scroll page and and diff types in that
+How to clear browser cookies before running the Test Suite
+How to set priorities in TestNG
+How to pass parameter from testng.xml file to test case ?
+Define groups in TestNG?
+What is robot class?
+How to get all options in dropdown?
+How to handle dynamic element on webpage?
+What is desired capabilities in selenium?
+How to multiple opened windows and tabs?
+Things learned in SQL
+What is DML?"
